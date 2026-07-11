@@ -91,3 +91,9 @@ The INT0 handler places the corresponding message in a circular buffer, that is 
 
 The secondary oscillator used as a RTC is a 32.768 kHz crystal.
 Temperature measuring is based on the well-known LM35 temperature sensor.
+
+## Sponsors
+The p18clock project is sponsored by [PCBWay](https://www.pcbway.com/).  PCBWay is now celebrating their [12th anniversary](https://www.pcbway.com/activity/anniversary12th.html), with many discount coupons available!
+The quality of both, PCB prototypes and customer service is excellent -- please, consider sending your production files to PCBWay for fabrication.
+
+[![PCBWay](doc/pcbway-logo.png)](https://www.pcbway.com/)
